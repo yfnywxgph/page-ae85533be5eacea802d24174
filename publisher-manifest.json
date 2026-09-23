@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "4e65b48c37fd0dfc4e11f42a",
+  "owner": "yfnywxgph",
+  "repo": "page-ae85533be5eacea802d24174",
+  "title": "Earth",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "ae85533be5eacea802d24174",
+      "a": "Earth",
+      "b": "2027官方最新地址导航",
+      "entity": "Earth",
+      "brand": "Earth",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "94a5ffe307d6b1a9fb4c7c8d6b596e5a2fe773af2f7dd09b741f21f3471f3ab9",
+      "content": {
+        "primary_entity": "Earth",
+        "keyword1": "Earth",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_DESCRIPTION": "，围绕套餐档位、设备数量与订阅周期展开对比，基础版适合轻量浏览，旗舰版兼顾流媒体与游戏加速，团队版面向多设备与高带宽需求。文中提供客户端选择建议与订阅导入步骤，便于按使用场景快速定位合适方案。",
+          "AI_HERO_SUBTITLE": "Earth 加速器套餐与客户端配置",
+          "AI_HERO_INTRO": "Earth 提供基础版、旗舰版与团队版三档订阅，覆盖从个人轻量使用到多设备团队协作的加速需求。不同档位在月流量、同时在线设备数与节点质量上有所区分，可结合自身设备数量与使用频率选择。",
+          "AI_VISUAL_TITLE": "Earth 加速方案",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人与团队",
+          "AI_HIGHLIGHT_2": "按年付可节省两个月费用",
+          "AI_HIGHLIGHT_3": "支持多平台客户端订阅",
+          "AI_FEATURES_TITLE": "套餐与设备匹配",
+          "AI_FEATURES_INTRO": "从设备数量、流量需求和订阅周期三个角度匹配更合适的档位。",
+          "AI_FEATURE_TITLE_1": "按设备数选档",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备、旗舰版 5 台、团队版 20 台，先统计常用终端数量再决定档位。",
+          "AI_FEATURE_TITLE_2": "按流量定档",
+          "AI_FEATURE_TEXT_2": "每月 100GB、300GB 与 1000GB 三档流量，视频与游戏高频用户建议选择较高档位。",
+          "AI_FEATURE_TITLE_3": "按年付更划算",
+          "AI_FEATURE_TEXT_3": "基础版年付 ¥150、旗舰版 ¥350、团队版 ¥850，相当于按月付节省两个月费用。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "根据设备系统选择适配客户端，再导入订阅信息完成配置。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，流量与设备数逐级提升，旗舰版额外提供 IPLC 专线游戏加速优化。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_GUIDE_INTRO": "先确定套餐档位，再确认设备适配，最后按客户端文档导入订阅。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版和团队版之间选择合适的档位。",
+          "AI_STEP_TITLE_2": "确认适配要求",
+          "AI_STEP_TEXT_2": "检查终端系统版本与网络环境，确认所选客户端满足运行条件。",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_STEP_TEXT_3": "按照客户端文档添加订阅地址，保存后更新节点列表即可使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选对套餐更省心",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定档位，按客户端文档完成订阅配置即可开始使用。",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台。可先在少量设备上体验，再根据实际需要升级到更高设备数的套餐。",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB。轻度浏览与短视频选基础版即可，多设备或大流量下载建议旗舰版及以上。",
+          "AI_FAQ_ANSWER_3": "在对应客户端中新建订阅并粘贴购买后获得的订阅地址，保存后更新节点列表，选择延迟合适的节点即可连接使用。",
+          "AI_FAQ_ANSWER_4": "旗舰版与团队版提供流媒体解锁，其中旗舰版为全节点原生解锁，团队版走 VIP 专属高带宽节点，适合对画质和稳定性要求较高的场景。",
+          "AI_FAQ_ANSWER_5": "按年付更划算，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，可先在月付套餐中体验，确认线路质量后再转为年付。",
+          "AI_FAQ_QUESTION_1": "Earth 一个账号能同时登录几台设备？",
+          "AI_FAQ_QUESTION_2": "不同套餐的月流量怎么选？",
+          "AI_FAQ_QUESTION_3": "订阅地址如何导入客户端？",
+          "AI_FAQ_QUESTION_4": "哪些套餐支持流媒体与游戏加速？",
+          "AI_FAQ_QUESTION_5": "月付和年付有什么区别？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "qinyigo.com",
+    "host": "qinyigo.com"
+  },
+  "file_hashes": {
+    "index.html": "864316617eba3e920edd3cf6e05a2da7da33ca27cc50a38f0894738d5d061ff8",
+    "sitemap.xml": "974b986adce3129153c7c403bffc30539739bf32ad53ec52ad7ffb4c957f2bb7",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "2945ce26731f5e34b3996b40487f2922027adc135b4ddeca8cd405e89f2f9268",
+    "robots.txt": "a67ef77fa2dcd7833d810b781737c1836f80ad8dfa869aba219f10f53d5a0975",
+    "772984224b718763b281cd625b0ba1e7.txt": "641459f8fe320ee9b3902b43e892cdb5e3107ab8624469c656bcd1126f0c997c"
+  },
+  "revision": "4c1a61cadfa240e27264c9cd52a6ef6df96b0f410675acb9fae086f96b7fe861"
+}
